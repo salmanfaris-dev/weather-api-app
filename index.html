@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather API</title>
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container header-inner">
+        <h1 class="title-header">Weather App</h1>
+      </div>
+    </header>
+    <main>
+      <section class="section-small search-section">
+        <div class="container">
+          <label for="searchInput" class="search-label"
+            >🔍 Search for a city</label
+          >
+          <div class="input-container">
+            <div class="input-wrapper">
+              <input
+                id="searchInput"
+                class="search-input"
+                type="text"
+                placeholder="Search city"
+              />
+              <ul id="citySuggestion" class="city-suggestion"></ul>
+            </div>
+            <button type="button" id="searchBtn" class="btn btn-primary">
+              Search
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="weatherSection" class="section-large weather-section" hidden>
+        <div id="cardContainer" class="container card-container" hidden>
+          <article class="card">
+            <h2 id="titleCity" class="title-city"></h2>
+
+            <p id="temperature" class="description-card"></p>
+            <p id="condition" class="description-card"></p>
+            <div class="subcard-container">
+              <p id="humidity" class="description-card"></p>
+              <span class="description-card">|</span>
+              <p id="wind" class="description-card"></p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <script src="js/script.js"></script>
+    </main>
+  </body>
+</html>
